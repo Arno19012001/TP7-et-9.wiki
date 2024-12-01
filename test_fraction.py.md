@@ -2,6 +2,10 @@
 
 https://youtu.be/TuPy0bSY7IA
 
+# Excel des valeurs : 
+
+https://1drv.ms/x/c/9b26c1bd6a593c48/EZc-uIbN3TNLqeF6ELEejqMBMuXVd1OVRMmbkowtb72cKQ?e=YB9zP2
+
 # Code : 
 
 ```
