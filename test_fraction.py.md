@@ -1,3 +1,9 @@
+# Vidéo demo : 
+
+https://youtu.be/TuPy0bSY7IA
+
+# Code : 
+
 ```
 import unittest
 from fraction import Fraction
