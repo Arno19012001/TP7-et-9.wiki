@@ -1,4 +1,6 @@
+# Vidéo démo : 
 
+https://youtube.com/shorts/6vu8p0mMGE0
 
 ```
 from math import gcd
