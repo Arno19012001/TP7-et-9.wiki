@@ -1,6 +1,8 @@
 # Vidéo démo : 
 
-https://youtube.com/shorts/6vu8p0mMGE0
+
+
+# Code : 
 
 ```
 from math import gcd
